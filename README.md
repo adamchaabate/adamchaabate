@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./magic.svg" width="100%" alt="Adam Chaabate, Full Stack Developer, with tech skills orbiting in a starry sky" />
+  <img src="./matrix.svg" width="100%" alt="Adam Chaabate, Full Stack Developer, on a green Matrix code rain" />
 </p>
 
-### 🧬 `spellbook.js`
+### 🧬 `system.js`
 
 ```js
 const adam = {
@@ -15,7 +15,7 @@ const adam = {
 };
 ```
 
-### 🎮 Quest log
+### 🎮 Mission log
 
 | Status | Quest | Loot |
 |:---:|---|---|
@@ -23,10 +23,10 @@ const adam = {
 | ⚔️ | **Stock & Customer Credit System**: team freelance project for a local business | `Full stack` `MySQL` |
 | 🏅 | **GitHub Basics** certification (Simplilearn) | `+1 Git` |
 
-### 🛠️ Inventory
+### 🛠️ Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,electron,php,mysql,git,github" alt="HTML, CSS, JavaScript, React, Electron, PHP, MySQL, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,electron,php,mysql,git,github&theme=dark" alt="HTML, CSS, JavaScript, React, Electron, PHP, MySQL, Git, GitHub" />
 </p>
 
 <details>
@@ -38,4 +38,4 @@ You found it. You read the details, and so do I.
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b9ebf,100:ff5fd2&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff66&height=110&section=footer" alt="" />
