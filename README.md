@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./terminal.svg" width="100%" alt="Terminal: Adam Chaabate, Full Stack Developer, open to internships and junior roles" />
+  <img src="./magic.svg" width="100%" alt="Adam Chaabate, Full Stack Developer, with tech skills orbiting in a starry sky" />
 </p>
 
-### 🧬 `adam.js`
+### 🧬 `spellbook.js`
 
 ```js
 const adam = {
